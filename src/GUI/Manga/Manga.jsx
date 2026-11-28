@@ -14,7 +14,7 @@ function Manga(){
   const searchData = { action: "mangaInfo", id: animeData.mangaID };
   console.log(searchData);
   if (!animeData) {
-      return <div>Dados do mangá não encontrados.</div>;
+      return <div>Manga data wasn't found.</div>;
   }
   const [pages, setPages] = useState(animeData.pages || []);
   if (!animeData.description) {
