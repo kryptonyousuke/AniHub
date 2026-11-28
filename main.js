@@ -87,7 +87,7 @@ ipcMain.handle("install-plugin", async () => {
 
 /*
 * 
-*     Send a command to a plugin selected by it's name.
+*     Send a command to a plugin selected by its name.
 * 
 */
 
@@ -120,7 +120,7 @@ function runSpecificPlugin(pluginName, inputData) {
       }
     });
 
-    // send data to stdin (plugin's stdin)
+    // send data to plugin's stdin
     py.stdin.write(JSON.stringify(inputData));
     py.stdin.end();
   });

@@ -16,7 +16,7 @@ function SearchedAnime({ animeName, animeID, episodes, plugin, keyVisual }){
             <p className={styles.animeName}>{animeName}</p>
             <p className={styles.animeEpisodesNumber}>{episodes} Episodes</p>
             <p className={styles.animeSeasonsNumber}>1 Seasons</p>
-            <h3>Watch
+            <h3 className="font-bold flex">Watch
                 <svg width="25" height="30" className={styles.arrowIconContainer} viewBox="0 0 24 24">
                   <defs>
                     <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">

@@ -44,7 +44,7 @@
     right: 30px;
 }
 .arrowIconContainer {
-    transform: translate(3px, 8px);
+    transform: translate(3px, 3px);
     transition: all .16s ease-in;
     transition-delay: .16s;
     margin-left: -10px;
