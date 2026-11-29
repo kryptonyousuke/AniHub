@@ -235,7 +235,8 @@ function createWindow() {
     minWidth: 1000,
     minHeight: 500,
     titleBarStyle: "hidden",
-    icon: path.join(__dirname, "build-icon/icons/png/1024x1024.png"),
+    icon: app.isPackaged ? path.join(app.getAppPath(), "dist/renderer/icon.png") :
+      path.join(app.getAppPath(), "public/icon.png"),
     webPreferences: {
       contextIsolation: true,
       nodeIntegration: false,
