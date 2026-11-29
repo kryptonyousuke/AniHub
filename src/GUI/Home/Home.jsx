@@ -37,7 +37,7 @@ function Home() {
   return <div className={styles.home}>
         <AnihubHeader/>
         <div className={styles.bannerArea}>
-          <img className={styles.banner} src="banner3.jpg" alt="banner"></img>
+          <img className={styles.banner} src="banner3.png" alt="banner"></img>
           <button className={styles.favBtn} onClick={()=>{ setIsStarred(prev=>!prev)}}>{!isStarred ? <Icon icon="line-md:heart" width="35" height="35" /> : <Icon icon="line-md:heart-filled" width="35" height="35" />} Favorite</button>
         </div>
         <div className={styles.windowShadow}></div>

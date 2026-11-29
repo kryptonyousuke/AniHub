@@ -17,7 +17,7 @@
 
 This project solves this by unifying your entire media library into a single, fluid, and high-performance interface. Powered by an open plugin system, it allows the community to aggregate any source seamlessly. Anyone can develop and distribute plugins, ensuring that your content is always just a click away.
 
-![anihub screenshot](screenshots/2026-01-30-183439_hyprshot.png)
+![anihub screenshot](screenshots/2026-11-29-184517_hyprshot.png)
 
 
 ## Why am I making this?
