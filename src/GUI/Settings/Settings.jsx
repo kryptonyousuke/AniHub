@@ -3,18 +3,17 @@ import styles from './Settings.module.css'
 import { CgClose } from "react-icons/cg";
 import { Icon } from '@iconify/react';
 import { useNavigate } from 'react-router-dom';
-import { Bar, Cell, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart } from 'recharts';
+import { Bar, BarChart, CartesianGrid, XAxis } from "recharts"
 
-const CustomTooltip = ({ active, payload, label }) => {
-  if (active && payload && payload.length) {
-    return (
-      <div className={styles.toolTipBox}>
-        <p>{`${label} : ${payload[0].value}`}</p>
-      </div>
-    );
-  }
-  return null;
-};
+import {
+  ChartContainer,
+  ChartLegend,
+  ChartLegendContent,
+  ChartTooltip,
+  ChartTooltipContent,
+} from "@/components/ui/chart"
+
+
 
 function Settings({ setSettingsVisible }) {
   const navigate = useNavigate();
@@ -26,14 +25,24 @@ function Settings({ setSettingsVisible }) {
   const [favAnime, setFavAnime] = useState([]);
   const [favSelectedOption, setFavSelectedOption] = useState(0);
   const [activeIndex, setActiveIndex] = useState(null);
-  const supposedData = [
-    { day: "Monday", hoursWatched: 2 },
-    { day: "Tuesday", hoursWatched: 7 },
-    { day: "Wednesday", hoursWatched: 12 },
-    { day: "Thursday", hoursWatched: 4 },
-    { day: "Friday", hoursWatched: 1 },
-    { day: "Saturday", hoursWatched: 10 },
-    { day: "Sunday", hoursWatched: 11 },
+  const chartConfig = {
+    day: {
+      label: "Day",
+      color: "#FE5F55",
+    },
+    hours: {
+      label: "Hours",
+      color: "#60a5fa",
+    },
+  };
+  const chartData = [
+    { day: "Monday", hours: 2 },
+    { day: "Tuesday", hours: 7 },
+    { day: "Wednesday", hours: 12 },
+    { day: "Thursday", hours: 4 },
+    { day: "Friday", hours: 1 },
+    { day: "Saturday", hours: 10 },
+    { day: "Sunday", hours: 11 },
   ];
   useEffect(() => {
     window.electronAPI.getAllPlugins().then((pluginList) => {
@@ -164,14 +173,20 @@ function Settings({ setSettingsVisible }) {
         }
 
         {selectedOption === 3 && <div className={styles.metrics}>
-          <ResponsiveContainer width="100%" height={400}>
-            <BarChart data={supposedData}>
-              <XAxis dataKey="day" tick={{fill: "#ccc"}} />
-              <YAxis axisLine={false} />
-              <Tooltip content={<CustomTooltip />} cursor={false} />
-              <Bar className={styles.chartBar} dataKey="hoursWatched" fill="#fe6055" radius={[20, 20, 10]}/>
+          <ChartContainer config={chartConfig} className="min-h-[200px] w-full">
+            <BarChart accessibilityLayer data={chartData}>
+              <CartesianGrid vertical={false} />
+              <XAxis
+                dataKey="day"
+                tickLine={false}
+                tickMargin={10}
+                axisLine={false}
+                tickFormatter={(value) => value.slice(0, 3)}
+              />
+                <ChartTooltip content={<ChartTooltipContent className="p-5 text-sm font-sans"/>} />
+              <Bar dataKey="hours" fill="var(--color-day)" radius={17} />
             </BarChart>
-          </ResponsiveContainer>
+          </ChartContainer>
         </div>
         }
         

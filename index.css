@@ -5,13 +5,15 @@
 @import "@fontsource-variable/geist";
 
 @custom-variant dark (&:is(.dark *));
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    outline: none;
+@layer base
+{
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      outline: none;
+  }
 }
-
 :root {
   --white: #dddddd;
   --background: oklch(1 0 0);
