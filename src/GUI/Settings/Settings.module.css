@@ -482,6 +482,20 @@
     fill: #bf4941;
 }
 
+.tooltipCursor {
+  animation: cursorFadeIn 0.2s ease forwards;
+  transition: transform 0.2s ease, width 0.2s ease;
+}
+
+@keyframes cursorFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
 .warning {
   background-color: #222200;
   border-radius: 10px;

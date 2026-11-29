@@ -13,7 +13,23 @@ import {
   ChartTooltipContent,
 } from "@/components/ui/chart"
 
+function CustomCursor({ x, y, width, height }) {
+  if (x == null || y == null || width == null || height == null) return null;
 
+  return (
+    <rect
+      x={0}
+      y={y}
+      width={width}
+      height={height}
+      rx={10}
+      ry={10}
+      pointerEvents="none"
+      className={`fill-muted ${styles.tooltipCursor}`}
+      style={{ transform: `translateX(${x}px)` }}
+    />
+  );
+}
 
 function Settings({ setSettingsVisible }) {
   const navigate = useNavigate();
@@ -167,7 +183,7 @@ function Settings({ setSettingsVisible }) {
             <div className={styles.cardElectron}>
               <Icon icon="eos-icons:atom-electron" width="60" height="60" className={styles.electronIcon} />
               <h1>Electron based</h1>
-              <p>AniHub uses electron to make a beautiful GUI and improve its development process :D</p>
+              <p>AniHub uses electron to build a beautiful GUI and improve its development process :D</p>
             </div>
           </div>
         }
@@ -183,7 +199,9 @@ function Settings({ setSettingsVisible }) {
                 axisLine={false}
                 tickFormatter={(value) => value.slice(0, 3)}
               />
-                <ChartTooltip content={<ChartTooltipContent className="p-5 text-sm font-sans"/>} />
+                <ChartTooltip
+                  cursor={<CustomCursor />}
+                  content={<ChartTooltipContent className="p-5 text-sm font-sans"/>} />
               <Bar dataKey="hours" fill="var(--color-day)" radius={17} />
             </BarChart>
           </ChartContainer>
