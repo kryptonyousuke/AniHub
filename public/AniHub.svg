@@ -1,125 +1,82 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
-<svg
-   width="297mm"
-   height="297mm"
-   viewBox="0 0 297 297"
-   version="1.1"
-   id="svg1"
-   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
-   sodipodi:docname="AniHub2.svg"
-   inkscape:export-filename="AniHub2.png"
-   inkscape:export-xdpi="87.574409"
-   inkscape:export-ydpi="87.574409"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:xlink="http://www.w3.org/1999/xlink"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <sodipodi:namedview
-     id="namedview1"
-     pagecolor="#505050"
-     bordercolor="#eeeeee"
-     borderopacity="1"
-     inkscape:showpageshadow="0"
-     inkscape:pageopacity="0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#505050"
-     inkscape:document-units="mm"
-     inkscape:zoom="0.50331262"
-     inkscape:cx="307.9597"
-     inkscape:cy="475.8474"
-     inkscape:window-width="1920"
-     inkscape:window-height="1008"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="layer1" />
-  <defs
-     id="defs1">
-    <linearGradient
-       id="linearGradient1"
-       inkscape:collect="always">
-      <stop
-         style="stop-color:#000000;stop-opacity:1;"
-         offset="0"
-         id="stop1" />
-      <stop
-         style="stop-color:#242424;stop-opacity:1;"
-         offset="1"
-         id="stop2" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="anihub-icon-grad" gradientUnits="userSpaceOnUse" x1="96" y1="104" x2="416" y2="408">
+      <stop offset="0%" stop-color="#FE5F55" />
+      <stop offset="50%" stop-color="#ff00d4" />
+      <stop offset="100%" stop-color="#3185FC" />
     </linearGradient>
-    <linearGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient1"
-       id="linearGradient2"
-       x1="88.839851"
-       y1="88.839645"
-       x2="208.16058"
-       y2="208.16039"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(1.7191864,0,0,1.7191864,-106.7996,-106.79918)" />
+
+    <linearGradient id="anihub-border-grad" gradientUnits="userSpaceOnUse" x1="256" y1="16" x2="256" y2="496">
+      <stop offset="0%" stop-color="#2e2e3b" />
+      <stop offset="50%" stop-color="#1a1a22" />
+      <stop offset="100%" stop-color="#101016" />
+    </linearGradient>
+
+    <radialGradient id="anihub-ambient-tl" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 110) rotate(45) scale(260)">
+      <stop offset="0%" stop-color="#FE5F55" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#FE5F55" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="anihub-ambient-br" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(402 402) rotate(45) scale(260)">
+      <stop offset="0%" stop-color="#3185FC" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#3185FC" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="anihub-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+
+    <clipPath id="anihub-clip">
+      <rect x="16" y="16" width="480" height="480" rx="112" />
+    </clipPath>
   </defs>
-  <g
-     inkscape:label="Camada 1"
-     inkscape:groupmode="layer"
-     id="layer1">
-    <rect
-       style="fill:url(#linearGradient2);stroke-width:12.8338;stroke-miterlimit:2.8;paint-order:stroke fill markers"
-       id="rect1"
-       width="290.10413"
-       height="285.58453"
-       x="3.447937"
-       y="5.7077332"
-       rx="30.915873"
-       ry="30.773438" />
-    <path
-       style="fill:#fe5f55;fill-opacity:1;stroke:#ffffff;stroke-width:3.43837;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-       d="m 260.12105,183.6489 -72.29986,0.4519"
-       id="path4-3"
-       sodipodi:nodetypes="cc" />
-    <path
-       style="fill:#fe5f55;fill-opacity:1;stroke:#ffffff;stroke-width:3.43837;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-       d="m 109.50022,183.17907 -72.299868,0.45188"
-       id="path4-3-6"
-       sodipodi:nodetypes="cc" />
-    <path
-       style="fill:#fe5f55;fill-opacity:1;stroke:#ffffff;stroke-width:15.2406;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-       d="M 63.171549,127.05089 86.217143,50.684132 126.43396,101.29405 c -12.86845,4.74557 -34.098748,7.03684 -63.262411,25.75684 z"
-       id="path2"
-       sodipodi:nodetypes="cccc" />
-    <path
-       style="fill:#fe5f55;fill-opacity:1;stroke:#ffffff;stroke-width:15.2406;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-       d="m 239.05576,127.05085 -23.0456,-76.366717 -40.2168,50.609887 c 12.86844,4.74557 34.09874,7.03683 63.2624,25.75683 z"
-       id="path2-3"
-       sodipodi:nodetypes="cccc" />
-    <ellipse
-       style="fill:#fe5f55;fill-opacity:1;stroke:#ffffff;stroke-width:10.2945;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-       id="path3"
-       cx="149.89664"
-       cy="183.4626"
-       rx="19.452429"
-       ry="11.909651" />
-    <path
-       style="fill:#fe5f55;fill-opacity:1;stroke:#ffffff;stroke-width:3.43837;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-       d="M 111.0452,200.04288 47.782818,219.92535"
-       id="path4"
-       sodipodi:nodetypes="cc" />
-    <path
-       style="fill:#fe5f55;fill-opacity:1;stroke:#ffffff;stroke-width:3.43837;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-       d="m 46.961962,149.99168 63.262378,19.88247"
-       id="path4-2"
-       sodipodi:nodetypes="cc" />
-    <path
-       style="fill:#fe5f55;fill-opacity:1;stroke:#ffffff;stroke-width:3.43837;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-       d="m 187.29465,167.62375 63.26238,-19.88247"
-       id="path4-2-5"
-       sodipodi:nodetypes="cc" />
-    <path
-       style="fill:#fe5f55;fill-opacity:1;stroke:#ffffff;stroke-width:3.43837;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-       d="m 186.97749,197.41771 63.26238,19.88247"
-       id="path4-1"
-       sodipodi:nodetypes="cc" />
+
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#000000" />
+
+  <g clip-path="url(#anihub-clip)">
+    <rect x="16" y="16" width="480" height="480" fill="url(#anihub-ambient-tl)" />
+    <rect x="16" y="16" width="480" height="480" fill="url(#anihub-ambient-br)" />
+
+    <g filter="url(#anihub-glow)" opacity="0.28">
+      <path
+        d="M 220,412 C 138,412 80,313 88,268 L 118,98 L 198,178 L 314,178 L 394,98 L 424,268 C 432,313 374,412 292,412"
+        stroke="url(#anihub-icon-grad)"
+        stroke-width="36"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </g>
   </g>
+
+  <path
+    d="M 220,412 C 138,412 80,313 88,268 L 118,98 L 198,178 L 314,178 L 394,98 L 424,268 C 432,313 374,412 292,412"
+    stroke="url(#anihub-icon-grad)"
+    stroke-width="36"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M 155,256 L 225,282 L 212,309 L 150,278 Z"
+    fill="url(#anihub-icon-grad)"
+    stroke="url(#anihub-icon-grad)"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M 357,256 L 287,282 L 300,309 L 362,278 Z"
+    fill="url(#anihub-icon-grad)"
+    stroke="url(#anihub-icon-grad)"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M 237,330 L 275,330 L 256,354 Z"
+    fill="url(#anihub-icon-grad)"
+    stroke="url(#anihub-icon-grad)"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+
+  <rect x="16" y="16" width="480" height="480" rx="112" stroke="url(#anihub-border-grad)" stroke-width="4" />
 </svg>

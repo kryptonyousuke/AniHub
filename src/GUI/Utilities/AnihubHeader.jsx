@@ -27,6 +27,7 @@ function AnihubHeader(){
               clearTimeout(searchTimeoutRef.current);
             }
             searchTimeoutRef.current = setTimeout(async () => {
+              setAnimeList([]);
               const searchData = { action: isMangaMode ? "searchManga" : "searchAnime", query: e.target.value };
               console.log(searchData);
               const pluginNames = await window.electronAPI.getAllPlugins();
