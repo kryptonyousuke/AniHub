@@ -93,9 +93,9 @@
   flex-direction: column;
   margin-top: 30px;
   gap: 20px;
-  border-radius: 20px;
+  border-radius: 30px;
   background-color: #101010;
-  border: 2px solid white;
+  border: 1px solid #333;
   margin-inline: 20%;
   padding: 30px;
   text-align: center;
@@ -109,7 +109,7 @@
   font-size: 1.1rem;
   font-family: Nunito, sans-serif;
   padding: 10px 20px;
-  border-radius: 10px;
+  border-radius: 24px;
   cursor: pointer;
   border: 3px solid transparent;
   transition: all 0.16s ease-in;
