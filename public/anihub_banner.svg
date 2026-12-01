@@ -1,0 +1,694 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" fill="none">
+  <defs>
+    <linearGradient id="anihub-icon-grad" gradientUnits="userSpaceOnUse" x1="96" y1="104" x2="416" y2="408">
+      <stop offset="0%" stop-color="#FE5F55" />
+      <stop offset="50%" stop-color="#ff00d4" />
+      <stop offset="100%" stop-color="#3185FC" />
+    </linearGradient>
+
+    <linearGradient id="icon-glint-grad" gradientUnits="userSpaceOnUse" x1="80" y1="100" x2="432" y2="412">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#ff85eb" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#8cc2ff" stop-opacity="0.9" />
+    </linearGradient>
+
+    <linearGradient id="anihub-text-grad" gradientUnits="userSpaceOnUse" x1="680" y1="245" x2="905" y2="335">
+      <stop offset="0%" stop-color="#FE5F55" />
+      <stop offset="50%" stop-color="#ff00d4" />
+      <stop offset="100%" stop-color="#3185FC" />
+    </linearGradient>
+
+    <linearGradient id="anihub-accent-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1280" y2="640">
+      <stop offset="0%" stop-color="#FE5F55" />
+      <stop offset="50%" stop-color="#ff00d4" />
+      <stop offset="100%" stop-color="#3185FC" />
+    </linearGradient>
+
+    <linearGradient id="ring1-grad" gradientUnits="userSpaceOnUse" x1="-325" y1="-320" x2="955" y2="320">
+      <stop offset="0%" stop-color="#FE5F55" />
+      <stop offset="50%" stop-color="#ff00d4" />
+      <stop offset="100%" stop-color="#3185FC" />
+    </linearGradient>
+
+    <linearGradient id="player-bar-grad" gradientUnits="userSpaceOnUse" x1="-340" y1="-612" x2="940" y2="28">
+      <stop offset="0%" stop-color="#FE5F55" />
+      <stop offset="50%" stop-color="#ff00d4" />
+      <stop offset="100%" stop-color="#3185FC" />
+    </linearGradient>
+
+    <linearGradient id="bar-sheen-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="wave-grad" gradientUnits="userSpaceOnUse" x1="0" y1="540" x2="1280" y2="590">
+      <stop offset="0%" stop-color="#FE5F55" />
+      <stop offset="48%" stop-color="#ff00d4" />
+      <stop offset="100%" stop-color="#3185FC" />
+    </linearGradient>
+
+    <linearGradient id="speedline-grad-1" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FE5F55" stop-opacity="0" />
+      <stop offset="45%" stop-color="#ff00d4" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#3185FC" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="speedline-grad-2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3185FC" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FE5F55" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ff00d4" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="card-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FE5F55" />
+      <stop offset="100%" stop-color="#ff00d4" />
+    </linearGradient>
+
+    <linearGradient id="card-grad-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff00d4" />
+      <stop offset="100%" stop-color="#3185FC" />
+    </linearGradient>
+
+    <linearGradient id="anihub-border-grad" gradientUnits="userSpaceOnUse" x1="256" y1="16" x2="256" y2="496">
+      <stop offset="0%" stop-color="#3b3b4e" />
+      <stop offset="50%" stop-color="#1d1d27" />
+      <stop offset="100%" stop-color="#101016" />
+    </linearGradient>
+
+    <radialGradient id="banner-glow-coral" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(325 320) scale(410)">
+      <stop offset="0%" stop-color="#FE5F55" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#ff00d4" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="banner-glow-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 360) scale(480)">
+      <stop offset="0%" stop-color="#3185FC" stop-opacity="0.19" />
+      <stop offset="50%" stop-color="#ff00d4" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="banner-glow-top" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 80) scale(360)">
+      <stop offset="0%" stop-color="#ff00d4" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="anihub-ambient-tl" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 110) rotate(45) scale(260)">
+      <stop offset="0%" stop-color="#FE5F55" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FE5F55" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="anihub-ambient-br" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(402 402) rotate(45) scale(260)">
+      <stop offset="0%" stop-color="#3185FC" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#3185FC" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="tech-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1" />
+      <circle cx="0" cy="0" r="1.3" fill="#ffffff" fill-opacity="0.12" />
+    </pattern>
+    <radialGradient id="grid-fade" cx="0.52" cy="0.5" r="0.62">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <mask id="grid-mask">
+      <rect width="1280" height="640" fill="url(#grid-fade)" />
+    </mask>
+
+    <filter id="anihub-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <filter id="soft-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+
+    <clipPath id="anihub-icon-clip">
+      <rect x="16" y="16" width="480" height="480" rx="112" />
+    </clipPath>
+    <clipPath id="banner-clip">
+      <rect width="1280" height="640" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    @keyframes glowBreathA {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.65; }
+    }
+    @keyframes glowBreathB {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes gridShimmer {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.75; }
+    }
+    .glow-coral { animation: glowBreathA 9s ease-in-out infinite; }
+    .glow-blue  { animation: glowBreathB 11s ease-in-out infinite; }
+    .glow-top   { animation: glowBreathA 7.5s ease-in-out -2s infinite; }
+    .grid-layer { animation: gridShimmer 13s ease-in-out infinite; }
+
+    @keyframes waveFloat1 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes waveFloat2 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(4px); }
+    }
+    @keyframes wavePulse {
+      0% { stroke-dashoffset: 2040; }
+      100% { stroke-dashoffset: 420; }
+    }
+    .wave-1 { animation: waveFloat1 8s ease-in-out infinite; }
+    .wave-2 { animation: waveFloat2 10s ease-in-out -3s infinite; }
+    .wave-3 { animation: waveFloat1 12s ease-in-out -5s infinite; }
+    .wave-stream-1 {
+      stroke-dasharray: 220 1600;
+      animation: wavePulse 5.5s linear infinite;
+    }
+    .wave-stream-2 {
+      stroke-dasharray: 220 1600;
+      animation: wavePulse 7.5s linear -2.8s infinite;
+    }
+
+    @keyframes speedlineBreath {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes speedlineStreak {
+      0% { transform: translate(-120px, 47.2px); opacity: 0; }
+      18% { opacity: 0.9; }
+      72% { opacity: 0.75; }
+      100% { transform: translate(220px, -86.6px); opacity: 0; }
+    }
+    .speedline-base { animation: speedlineBreath 5s ease-in-out infinite; }
+    .streak-1 { animation: speedlineStreak 3.8s cubic-bezier(0.22, 0.61, 0.36, 1) -0.5s infinite; }
+    .streak-2 { animation: speedlineStreak 4.4s cubic-bezier(0.22, 0.61, 0.36, 1) -1.9s infinite; }
+    .streak-3 { animation: speedlineStreak 3.5s cubic-bezier(0.22, 0.61, 0.36, 1) -2.7s infinite; }
+    .streak-4 { animation: speedlineStreak 4.9s cubic-bezier(0.22, 0.61, 0.36, 1) -1.2s infinite; }
+
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(-360deg); }
+    }
+    @keyframes nodeHalo {
+      0%, 100% { transform: scale(1); opacity: 0.22; }
+      50% { transform: scale(1.65); opacity: 0.05; }
+    }
+    @keyframes reticlePulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.85; }
+    }
+    .hud-ring-1 { animation: spinCW 28s linear infinite; }
+    .hud-ring-2 { animation: spinCCW 40s linear infinite; }
+    .hud-ring-3 { animation: spinCW 58s linear infinite; }
+    .node-halo  { animation: nodeHalo 3.2s ease-in-out infinite; }
+    .node-halo-delay { animation: nodeHalo 3.2s ease-in-out -1.6s infinite; }
+    .hud-reticle { animation: reticlePulse 3.6s ease-in-out infinite; }
+
+    @keyframes cardFloat1 {
+      0%, 100% { transform: translateY(0px) rotate(11deg); }
+      50% { transform: translateY(-9px) rotate(12.6deg); }
+    }
+    @keyframes cardFloat2 {
+      0%, 100% { transform: translateY(0px) rotate(-9deg); }
+      50% { transform: translateY(8px) rotate(-10.8deg); }
+    }
+    @keyframes miniPlayPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.09); }
+    }
+    @keyframes miniProgress {
+      0% { transform: scaleX(0.5946); }
+      55% { transform: scaleX(0.96); }
+      65% { transform: scaleX(0.18); }
+      100% { transform: scaleX(0.5946); }
+    }
+    @keyframes mangaPanelSeq {
+      0%, 100% { stroke-opacity: 0.22; }
+      15% { stroke-opacity: 0.72; }
+      35% { stroke-opacity: 0.22; }
+    }
+    @keyframes mangaPanelSeqLast {
+      0%, 100% { stroke-opacity: 0.12; }
+      15% { stroke-opacity: 0.45; }
+      35% { stroke-opacity: 0.12; }
+    }
+    .card-float-1 { animation: cardFloat1 6.5s ease-in-out infinite; }
+    .card-float-2 { animation: cardFloat2 7.8s ease-in-out -2.4s infinite; }
+    .mini-play { animation: miniPlayPulse 2.8s ease-in-out infinite; }
+    .mini-progress { animation: miniProgress 9s linear infinite; }
+    .manga-panel-1 { animation: mangaPanelSeq 8s ease-in-out 0s infinite; }
+    .manga-panel-2 { animation: mangaPanelSeq 8s ease-in-out -6s infinite; }
+    .manga-panel-3 { animation: mangaPanelSeq 8s ease-in-out -4s infinite; }
+    .manga-panel-4 { animation: mangaPanelSeqLast 8s ease-in-out -2s infinite; }
+
+    @keyframes sparkleTwinkle {
+      0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.72; }
+      35% { transform: scale(0.55) rotate(-14deg); opacity: 0.28; }
+      70% { transform: scale(1.24) rotate(18deg); opacity: 1; }
+    }
+    @keyframes bokehDriftA {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.28; }
+      50% { transform: translate(8px, -11px); opacity: 0.45; }
+    }
+    @keyframes bokehDriftB {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.26; }
+      50% { transform: translate(-9px, 9px); opacity: 0.42; }
+    }
+    .sparkle-1 { animation: sparkleTwinkle 3.8s ease-in-out infinite; }
+    .sparkle-2 { animation: sparkleTwinkle 4.6s ease-in-out -1.4s infinite; }
+    .sparkle-3 { animation: sparkleTwinkle 4.1s ease-in-out -2.5s infinite; }
+    .sparkle-4 { animation: sparkleTwinkle 3.3s ease-in-out -0.8s infinite; }
+    .sparkle-5 { animation: sparkleTwinkle 5.0s ease-in-out -3.1s infinite; }
+    .bokeh-1 { animation: bokehDriftA 9s ease-in-out infinite; }
+    .bokeh-2 { animation: bokehDriftB 11s ease-in-out -3s infinite; }
+    .bokeh-3 { animation: bokehDriftA 10s ease-in-out -5s infinite; }
+    .bokeh-4 { animation: bokehDriftB 8.5s ease-in-out -1.5s infinite; }
+
+    @keyframes hudTextPulse {
+      0%, 100% { fill-opacity: 0.26; }
+      50% { fill-opacity: 0.44; }
+    }
+    @keyframes playerSeekBar {
+      0% { transform: scaleX(0.4417); }
+      55% { transform: scaleX(0.94); }
+      63% { transform: scaleX(0.10); }
+      100% { transform: scaleX(0.4417); }
+    }
+    @keyframes playerSeekHead {
+      0% { transform: translateX(265px); }
+      55% { transform: translateX(564px); }
+      63% { transform: translateX(60px); }
+      100% { transform: translateX(265px); }
+    }
+    @keyframes playerHalo {
+      0%, 100% { transform: scale(1); opacity: 0.28; }
+      50% { transform: scale(1.55); opacity: 0.08; }
+    }
+    .hud-text { animation: hudTextPulse 5.5s ease-in-out infinite; }
+    .player-progress { animation: playerSeekBar 12s linear infinite; }
+    .player-head { animation: playerSeekHead 12s linear infinite; }
+    .player-halo { animation: playerHalo 2.2s ease-in-out infinite; }
+
+    /* Mascote / Ícone oficial */
+    @keyframes iconLevitate {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes iconGlowPulse {
+      0%, 100% { opacity: 0.34; }
+      50% { opacity: 0.56; }
+    }
+    @keyframes iconGlint {
+      0% { stroke-dashoffset: 1580; opacity: 0; }
+      6% { opacity: 0.72; }
+      38% { opacity: 0.72; }
+      45% { stroke-dashoffset: 280; opacity: 0; }
+      100% { stroke-dashoffset: 280; opacity: 0; }
+    }
+    @keyframes mascotBlink {
+      0%, 84%, 92%, 100% { transform: scaleY(1); }
+      88% { transform: scaleY(0.08); }
+    }
+    .icon-float { animation: iconLevitate 6s ease-in-out infinite; }
+    .icon-glow { animation: iconGlowPulse 4.5s ease-in-out infinite; }
+    .icon-glint {
+      stroke-dasharray: 140 1300;
+      animation: iconGlint 7s ease-in-out infinite;
+    }
+    .mascot-eyes { animation: mascotBlink 6.5s ease-in-out infinite; }
+
+    @keyframes badgePing {
+      0% { transform: scale(1); opacity: 0.85; }
+      75%, 100% { transform: scale(2.5); opacity: 0; }
+    }
+    @keyframes pillHighlight {
+      0%, 42%, 100% { stroke-opacity: 0; }
+      16% { stroke-opacity: 0.65; }
+    }
+    @keyframes pillHalo {
+      0%, 42%, 100% { transform: scale(1); opacity: 0; }
+      16% { transform: scale(1.9); opacity: 0.45; }
+    }
+    @keyframes barSheen {
+      0% { transform: translateX(0px); opacity: 0; }
+      10% { opacity: 1; }
+      50% { opacity: 1; }
+      60% { transform: translateX(1580px); opacity: 0; }
+      100% { transform: translateX(1580px); opacity: 0; }
+    }
+    .badge-ping { animation: badgePing 2.8s cubic-bezier(0, 0, 0.2, 1) infinite; }
+    .pill-border-1 { animation: pillHighlight 6s ease-in-out 0s infinite; }
+    .pill-border-2 { animation: pillHighlight 6s ease-in-out -4s infinite; }
+    .pill-border-3 { animation: pillHighlight 6s ease-in-out -2s infinite; }
+    .pill-halo-1 { animation: pillHalo 6s ease-in-out 0s infinite; }
+    .pill-halo-2 { animation: pillHalo 6s ease-in-out -4s infinite; }
+    .pill-halo-3 { animation: pillHalo 6s ease-in-out -2s infinite; }
+    .bar-sheen { animation: barSheen 5.5s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  ]]></style>
+
+  <g clip-path="url(#banner-clip)">
+    <rect width="1280" height="640" fill="#000000" />
+
+    <rect class="glow-coral" width="1280" height="640" fill="url(#banner-glow-coral)" />
+    <rect class="glow-blue" width="1280" height="640" fill="url(#banner-glow-blue)" />
+    <rect class="glow-top" width="1280" height="640" fill="url(#banner-glow-top)" />
+    <rect class="grid-layer" width="1280" height="640" fill="url(#tech-grid)" mask="url(#grid-mask)" />
+
+    <g class="wave-1">
+      <path
+        d="M -20,565 C 240,495 490,625 780,550 C 1010,492 1150,575 1300,525"
+        stroke="url(#wave-grad)"
+        stroke-width="2"
+        stroke-opacity="0.28"
+      />
+      <path
+        class="wave-stream-1"
+        d="M -20,565 C 240,495 490,625 780,550 C 1010,492 1150,575 1300,525"
+        stroke="url(#wave-grad)"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-opacity="0.72"
+        stroke-dashoffset="2040"
+      />
+    </g>
+
+    <g class="wave-2">
+      <path
+        d="M -20,588 C 280,535 530,638 830,572 C 1045,525 1175,595 1300,555"
+        stroke="url(#wave-grad)"
+        stroke-width="1.5"
+        stroke-opacity="0.18"
+      />
+      <path
+        class="wave-stream-2"
+        d="M -20,588 C 280,535 530,638 830,572 C 1045,525 1175,595 1300,555"
+        stroke="url(#wave-grad)"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-opacity="0.58"
+        stroke-dashoffset="2040"
+      />
+    </g>
+
+    <g class="wave-3">
+      <path
+        d="M -20,612 C 330,570 600,645 910,590 C 1105,555 1195,612 1300,582 L 1300,660 L -20,660 Z"
+        fill="url(#wave-grad)"
+        fill-opacity="0.05"
+        stroke="url(#wave-grad)"
+        stroke-width="1"
+        stroke-opacity="0.12"
+      />
+    </g>
+
+    <g class="speedline-base">
+      <line x1="-20" y1="540" x2="310" y2="410" stroke="url(#speedline-grad-2)" stroke-width="2.5" />
+      <line x1="25" y1="620" x2="410" y2="468" stroke="url(#speedline-grad-1)" stroke-width="1.5" />
+      <line x1="-10" y1="470" x2="180" y2="395" stroke="url(#speedline-grad-1)" stroke-width="1.5" />
+      <line x1="780" y1="120" x2="1240" y2="-60" stroke="url(#speedline-grad-1)" stroke-width="2" />
+      <line x1="890" y1="185" x2="1300" y2="25" stroke="url(#speedline-grad-2)" stroke-width="3" />
+      <line x1="960" y1="245" x2="1310" y2="108" stroke="url(#speedline-grad-1)" stroke-width="1.2" />
+      <line x1="770" y1="590" x2="1260" y2="398" stroke="url(#speedline-grad-2)" stroke-width="2" />
+    </g>
+    <g>
+      <line class="streak-1" x1="-20" y1="540" x2="310" y2="410" stroke="url(#speedline-grad-2)" stroke-width="2.5" />
+      <line class="streak-2" x1="780" y1="120" x2="1240" y2="-60" stroke="url(#speedline-grad-1)" stroke-width="2" />
+      <line class="streak-3" x1="890" y1="185" x2="1300" y2="25" stroke="url(#speedline-grad-2)" stroke-width="2.8" />
+      <line class="streak-4" x1="770" y1="590" x2="1260" y2="398" stroke="url(#speedline-grad-2)" stroke-width="2" />
+    </g>
+
+    <g transform="translate(325, 320)">
+      <g class="hud-ring-1">
+        <circle cx="0" cy="0" r="198" stroke="url(#ring1-grad)" stroke-width="1.5" stroke-opacity="0.34" stroke-dasharray="32 14 6 14" />
+        <circle cx="-173" cy="-98" r="4" fill="#FE5F55" fill-opacity="0.75" />
+        <g transform="translate(-173, -98)">
+          <circle class="node-halo" cx="0" cy="0" r="9" fill="#FE5F55" fill-opacity="0.2" />
+        </g>
+        <circle cx="171" cy="-102" r="3.5" fill="#ff00d4" fill-opacity="0.7" />
+      </g>
+
+      <g class="hud-ring-2">
+        <circle cx="0" cy="0" r="238" stroke="#ff00d4" stroke-width="1.2" stroke-opacity="0.20" stroke-dasharray="130 55 45 55" />
+        <circle cx="-113" cy="208" r="4" fill="#3185FC" fill-opacity="0.75" />
+        <g transform="translate(-113, 208)">
+          <circle class="node-halo node-halo-delay" cx="0" cy="0" r="9" fill="#3185FC" fill-opacity="0.2" />
+        </g>
+      </g>
+
+      <g class="hud-ring-3">
+        <circle cx="0" cy="0" r="278" stroke="#3185FC" stroke-width="2" stroke-opacity="0.25" stroke-dasharray="3 15" />
+      </g>
+
+      <path class="hud-reticle" d="M 0,-246 L 0,-230 M -8,-238 L 8,-238" stroke="#FE5F55" stroke-opacity="0.4" stroke-width="1.5" />
+      <path class="hud-reticle" d="M 0,230 L 0,246 M -8,238 L 8,238" stroke="#3185FC" stroke-opacity="0.4" stroke-width="1.5" />
+    </g>
+
+    <g transform="translate(1168, 128)" opacity="0.92">
+      <g class="card-float-1">
+        <rect x="-92" y="-118" width="184" height="236" rx="18" fill="#07070c" fill-opacity="0.82" stroke="url(#card-grad-1)" stroke-opacity="0.38" stroke-width="1.5" />
+        <!-- Área de vídeo -->
+        <rect x="-74" y="-98" width="148" height="102" rx="10" fill="#10101a" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1" />
+        <g transform="translate(0, -47)">
+          <g class="mini-play">
+            <circle cx="0" cy="0" r="22" fill="#000000" fill-opacity="0.55" stroke="url(#card-grad-1)" stroke-opacity="0.55" stroke-width="1.5" />
+            <path d="M -6,-9 L 11,0 L -6,9 Z" fill="url(#card-grad-1)" fill-opacity="0.8" />
+          </g>
+        </g>
+        <rect x="-74" y="20" width="96" height="8" rx="4" fill="#ffffff" fill-opacity="0.14" />
+        <rect x="-74" y="36" width="132" height="6" rx="3" fill="#ffffff" fill-opacity="0.07" />
+        <rect x="-74" y="50" width="76" height="6" rx="3" fill="#ffffff" fill-opacity="0.07" />
+        <rect x="-74" y="84" width="148" height="4" rx="2" fill="#ffffff" fill-opacity="0.09" />
+        <g transform="translate(-74, 84)">
+          <rect class="mini-progress" x="0" y="0" width="148" height="4" rx="2" fill="url(#card-grad-1)" fill-opacity="0.65" />
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(1196, 458)" opacity="0.92">
+      <g class="card-float-2">
+        <rect x="-94" y="-122" width="188" height="244" rx="18" fill="#07070c" fill-opacity="0.85" stroke="url(#card-grad-2)" stroke-opacity="0.36" stroke-width="1.5" />
+        <rect class="manga-panel-1" x="-76" y="-102" width="152" height="64" rx="6" fill="#10101b" stroke="#3185FC" stroke-opacity="0.22" stroke-width="1.2" />
+        <polygon class="manga-panel-2" points="-76,-28 8,-28 -4,44 -76,44" fill="#10101b" stroke="#ff00d4" stroke-opacity="0.22" stroke-width="1.2" />
+        <polygon class="manga-panel-3" points="18,-28 76,-28 76,44 6,44" fill="#10101b" stroke="#3185FC" stroke-opacity="0.22" stroke-width="1.2" />
+        <rect class="manga-panel-4" x="-76" y="54" width="152" height="48" rx="6" fill="#10101b" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.2" />
+        <ellipse cx="38" cy="-72" rx="20" ry="12" fill="#ffffff" fill-opacity="0.07" />
+      </g>
+    </g>
+
+    <g>
+      <g transform="translate(102, 110)">
+        <path class="sparkle-1" d="M 0,-16 Q 0,0 16,0 Q 0,0 0,16 Q 0,0 -16,0 Q 0,0 0,-16 Z" fill="#FE5F55" fill-opacity="0.65" />
+      </g>
+      <g transform="translate(1018, 92)">
+        <path class="sparkle-2" d="M 0,-18 Q 0,0 18,0 Q 0,0 0,18 Q 0,0 -18,0 Q 0,0 0,-18 Z" fill="#ff00d4" fill-opacity="0.6" />
+      </g>
+      <g transform="translate(970, 524)">
+        <path class="sparkle-3" d="M 0,-14 Q 0,0 14,0 Q 0,0 0,14 Q 0,0 -14,0 Q 0,0 0,-14 Z" fill="#3185FC" fill-opacity="0.65" />
+      </g>
+      <g transform="translate(526, 105)">
+        <path class="sparkle-4" d="M 0,-9 Q 0,0 9,0 Q 0,0 0,9 Q 0,0 -9,0 Q 0,0 0,-9 Z" fill="#ffffff" fill-opacity="0.45" />
+      </g>
+      <g transform="translate(1040, 290)">
+        <path class="sparkle-5" d="M 0,-8 Q 0,0 8,0 Q 0,0 0,8 Q 0,0 -8,0 Q 0,0 0,-8 Z" fill="#ffffff" fill-opacity="0.38" />
+      </g>
+
+      <g transform="translate(96, 390)">
+        <circle class="bokeh-1" cx="0" cy="0" r="5" fill="#FE5F55" fill-opacity="0.28" filter="url(#soft-blur)" />
+      </g>
+      <g transform="translate(932, 148)">
+        <circle class="bokeh-2" cx="0" cy="0" r="6" fill="#ff00d4" fill-opacity="0.26" filter="url(#soft-blur)" />
+      </g>
+      <g transform="translate(1062, 548)">
+        <circle class="bokeh-3" cx="0" cy="0" r="7" fill="#3185FC" fill-opacity="0.30" filter="url(#soft-blur)" />
+      </g>
+      <g transform="translate(590, 520)">
+        <circle class="bokeh-4" cx="0" cy="0" r="4" fill="#ff00d4" fill-opacity="0.22" filter="url(#soft-blur)" />
+      </g>
+    </g>
+
+    <g stroke="#ffffff" stroke-opacity="0.20" stroke-width="1.5">
+      <path d="M 24,52 L 24,24 L 52,24" />
+      <path d="M 1228,24 L 1256,24 L 1256,52" />
+      <path d="M 24,588 L 24,616 L 52,616" />
+      <path d="M 1228,616 L 1256,616 L 1256,588" />
+    </g>
+    <text
+      class="hud-text"
+      x="42"
+      y="46"
+      fill="#ffffff"
+      fill-opacity="0.26"
+      font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace"
+      font-size="11"
+      letter-spacing="2"
+    >SYS // ANIHUB.DESKTOP</text>
+    <text
+      class="hud-text"
+      x="42"
+      y="596"
+      fill="#ffffff"
+      fill-opacity="0.24"
+      font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace"
+      font-size="11"
+      letter-spacing="2"
+    >STREAM • READER • PLUGINS</text>
+
+    <g>
+      <rect x="340" y="612" width="600" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.10" />
+      <g transform="translate(340, 612)">
+        <rect class="player-progress" x="0" y="0" width="600" height="3" rx="1.5" fill="url(#player-bar-grad)" fill-opacity="0.65" />
+      </g>
+      <g transform="translate(340, 613.5)">
+        <g class="player-head">
+          <circle cx="0" cy="0" r="4" fill="#ff00d4" />
+          <circle class="player-halo" cx="0" cy="0" r="8" fill="#ff00d4" fill-opacity="0.25" />
+        </g>
+      </g>
+    </g>
+
+    <g class="icon-float">
+      <g transform="translate(165, 160) scale(0.625)">
+        <rect x="16" y="16" width="480" height="480" rx="112" fill="#000000" />
+
+        <g clip-path="url(#anihub-icon-clip)">
+          <rect x="16" y="16" width="480" height="480" fill="url(#anihub-ambient-tl)" />
+          <rect x="16" y="16" width="480" height="480" fill="url(#anihub-ambient-br)" />
+
+          <g class="icon-glow" filter="url(#anihub-glow)" opacity="0.34">
+            <path
+              d="M 220,412 C 138,412 80,313 88,268 L 118,98 L 198,178 L 314,178 L 394,98 L 424,268 C 432,313 374,412 292,412"
+              stroke="url(#anihub-icon-grad)"
+              stroke-width="36"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </g>
+        </g>
+
+        <path
+          d="M 220,412 C 138,412 80,313 88,268 L 118,98 L 198,178 L 314,178 L 394,98 L 424,268 C 432,313 374,412 292,412"
+          stroke="url(#anihub-icon-grad)"
+          stroke-width="36"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+        <path
+          class="icon-glint"
+          d="M 220,412 C 138,412 80,313 88,268 L 118,98 L 198,178 L 314,178 L 394,98 L 424,268 C 432,313 374,412 292,412"
+          stroke="url(#icon-glint-grad)"
+          stroke-width="10"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          opacity="0"
+        />
+
+        <g transform="translate(256, 282.5)">
+          <g class="mascot-eyes">
+            <path
+              d="M -101,-26.5 L -31,-0.5 L -44,26.5 L -106,-4.5 Z"
+              fill="url(#anihub-icon-grad)"
+              stroke="url(#anihub-icon-grad)"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M 101,-26.5 L 31,-0.5 L 44,26.5 L 106,-4.5 Z"
+              fill="url(#anihub-icon-grad)"
+              stroke="url(#anihub-icon-grad)"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+          </g>
+        </g>
+
+        <path
+          d="M 237,330 L 275,330 L 256,354 Z"
+          fill="url(#anihub-icon-grad)"
+          stroke="url(#anihub-icon-grad)"
+          stroke-width="4"
+          stroke-linejoin="round"
+        />
+        <rect x="16" y="16" width="480" height="480" rx="112" stroke="url(#anihub-border-grad)" stroke-width="5" />
+      </g>
+    </g>
+
+    <g>
+      <rect x="540" y="196" width="310" height="34" rx="17" fill="#090910" fill-opacity="0.9" stroke="#292938" stroke-width="1.5" />
+      <g transform="translate(560, 213)">
+        <circle class="badge-ping" cx="0" cy="0" r="4.5" fill="none" stroke="#ff00d4" stroke-width="1.5" opacity="0" />
+      </g>
+      <circle cx="560" cy="213" r="4.5" fill="url(#anihub-accent-grad)" />
+      <text
+        x="575"
+        y="217.5"
+        fill="#d4d4d8"
+        font-family="'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+        font-size="12"
+        font-weight="600"
+        letter-spacing="1.8"
+      >PLUGIN-DRIVEN DESKTOP APP</text>
+    </g>
+
+    <text
+      x="536"
+      y="322"
+      font-family="'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+      font-size="104"
+      font-weight="800"
+      letter-spacing="-3"
+    ><tspan fill="#ffffff">Ani</tspan><tspan fill="url(#anihub-text-grad)">Hub</tspan></text>
+
+    <text
+      x="540"
+      y="372"
+      fill="#b4b4be"
+      font-family="'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+      font-size="23"
+      font-weight="400"
+    >Open-source anime streaming client &amp; manga reader.</text>
+
+    <g font-family="'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="500">
+      <rect x="540" y="408" width="164" height="38" rx="19" fill="#08080e" fill-opacity="0.9" stroke="#252532" stroke-width="1.5" />
+      <rect class="pill-border-1" x="540" y="408" width="164" height="38" rx="19" fill="none" stroke="#FE5F55" stroke-width="1.5" stroke-opacity="0" />
+      <g transform="translate(561, 427)">
+        <circle class="pill-halo-1" cx="0" cy="0" r="4" fill="#FE5F55" opacity="0" />
+      </g>
+      <circle cx="561" cy="427" r="4" fill="#FE5F55" />
+      <text x="575" y="432" fill="#e4e4e7">Anime &amp; Manga</text>
+
+      <rect x="718" y="408" width="166" height="38" rx="19" fill="#08080e" fill-opacity="0.9" stroke="#252532" stroke-width="1.5" />
+      <rect class="pill-border-2" x="718" y="408" width="166" height="38" rx="19" fill="none" stroke="#ff00d4" stroke-width="1.5" stroke-opacity="0" />
+      <g transform="translate(739, 427)">
+        <circle class="pill-halo-2" cx="0" cy="0" r="4" fill="#ff00d4" opacity="0" />
+      </g>
+      <circle cx="739" cy="427" r="4" fill="#ff00d4" />
+      <text x="753" y="432" fill="#e4e4e7">Plugin System</text>
+
+      <rect x="898" y="408" width="170" height="38" rx="19" fill="#08080e" fill-opacity="0.9" stroke="#252532" stroke-width="1.5" />
+      <rect class="pill-border-3" x="898" y="408" width="170" height="38" rx="19" fill="none" stroke="#3185FC" stroke-width="1.5" stroke-opacity="0" />
+      <g transform="translate(919, 427)">
+        <circle class="pill-halo-3" cx="0" cy="0" r="4" fill="#3185FC" opacity="0" />
+      </g>
+      <circle cx="919" cy="427" r="4" fill="#3185FC" />
+      <text x="933" y="432" fill="#e4e4e7">Cross-Platform</text>
+    </g>
+
+    <rect x="1" y="1" width="1278" height="638" stroke="#181822" stroke-width="2" />
+    <rect x="0" y="636" width="1280" height="4" fill="url(#anihub-accent-grad)" opacity="0.9" />
+    <rect class="bar-sheen" x="-280" y="636" width="280" height="4" fill="url(#bar-sheen-grad)" opacity="0" />
+  </g>
+</svg>
